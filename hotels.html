@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hotels | LuxStay</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <h1 class="logo">LuxStay</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="hotels.html">Hotels</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="hotel-section">
+  <h2>Explore Our Hotels</h2>
+
+  <div class="hotel-grid">
+
+    <!-- 1 -->
+    <div class="hotel-card">
+      <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb" alt="Royal Palace Hotel – Paris">
+      <h3>Royal Palace Hotel – Paris</h3>
+      <p>5-Star Luxury</p><br>
+      <button class="btn" onclick="openBooking('Royal Palace Hotel – Paris')">Book Now</button>
+    </div>
+
+    <!-- 2 -->
+    <div class="hotel-card">
+      <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945" alt="Ocean View Resort – Maldives">
+      <h3>Ocean View Resort – Maldives</h3>
+      <p>Beach Paradise</p>
+      <button class="btn" onclick="openBooking('Ocean View Resort – Maldives')">Book Now</button>
+    </div>
+
+    <!-- 3 -->
+    <div class="hotel-card">
+      <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4" alt="Skyline Grand Hotel – Dubai">
+      <h3>Skyline Grand Hotel – Dubai</h3>
+      <p>Luxury City Stay</p>
+      <button class="btn" onclick="openBooking('Skyline Grand Hotel – Dubai')">Book Now</button>
+    </div>
+
+    <!-- 4 -->
+    <div class="hotel-card">
+      <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa" alt="The Imperial Stay – London">
+      <h3>The Imperial Stay – London</h3>
+      <p>Classic Elegance</p>
+      <button class="btn" onclick="openBooking('The Imperial Stay – London')">Book Now</button>
+    </div>
+
+    <!-- 5 -->
+    <div class="hotel-card">
+      <img src="download.webp" alt="">
+      <h3>Golden Sands Resort – Bali</h3>
+      <p>Nature & Luxury</p>
+      <button class="btn" onclick="openBooking('Golden Sands Resort – Bali')">Book Now</button>
+    </div>
+
+    <!-- 6 -->
+    <div class="hotel-card">
+      <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267" alt="Aurora Luxury Hotel – Switzerland">
+      <h3>Aurora Luxury Hotel – Switzerland</h3>
+      <p>Mountain View Retreat</p>
+      <button class="btn" onclick="openBooking('Aurora Luxury Hotel – Switzerland')">Book Now</button>
+    </div>
+
+    <!-- 7 -->
+    <div class="hotel-card">
+      <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461" alt="Pearl Continental Resort – Turkey">
+      <h3>Pearl Continental Resort – Turkey</h3>
+      <p>Seaside Luxury</p>
+      <button class="btn" onclick="openBooking('Pearl Continental Resort – Turkey')">Book Now</button>
+    </div>
+
+    <!-- 8 -->
+    <div class="hotel-card">
+      <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85" alt="Blue Horizon Hotel – Greece">
+      <h3>Blue Horizon Hotel – Greece</h3>
+      <p>Ocean View Luxury</p>
+      <button class="btn" onclick="openBooking('Blue Horizon Hotel – Greece')">Book Now</button>
+    </div>
+
+    <!-- 9 -->
+    <div class="hotel-card">
+      <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b" alt="Crystal Bay Resort – Thailand">
+      <h3>Crystal Bay Resort – Thailand</h3>
+      <p>Island Escape</p>
+      <button class="btn" onclick="openBooking('Crystal Bay Resort – Thailand')">Book Now</button>
+    </div>
+
+    <!-- 10 -->
+    <div class="hotel-card">
+      <img src="https://images.unsplash.com/photo-1444201983204-c43cbd584d93" alt="Grand Elite Hotel – New York">
+      <h3>Grand Elite Hotel – New York</h3>
+      <p>Urban Luxury</p>
+      <button class="btn" onclick="openBooking('Grand Elite Hotel – New York')">Book Now</button>
+    </div>
+
+    <!-- 11 -->
+    <div class="hotel-card">
+      <img src="https://images.unsplash.com/photo-1568495248636-6432b97bd949" alt="Silver Crown Hotel – Rome">
+      <h3>Silver Crown Hotel – Rome</h3>
+      <p>Historic Elegance</p>
+      <button class="btn" onclick="openBooking('Silver Crown Hotel – Rome')">Book Now</button>
+    </div>
+
+    <!-- 12 -->
+    <div class="hotel-card">
+      <img src="https://images.unsplash.com/photo-1540541338287-41700207dee6" alt="Paradise Palm Resort – Hawaii">
+      <h3>Paradise Palm Resort – Hawaii</h3>
+      <p>Tropical Luxury</p>
+      <button class="btn" onclick="openBooking('Paradise Palm Resort – Hawaii')">Book Now</button>
+    </div>
+
+    <!-- 13 -->
+    <div class="hotel-card">
+      <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d" alt="Emerald City Hotel – Singapore">
+      <h3>Emerald City Hotel – Singapore</h3>
+      <p>Modern Comfort</p>
+      <button class="btn" onclick="openBooking('Emerald City Hotel – Singapore')">Book Now</button>
+    </div>
+
+    <!-- 14 -->
+    <div class="hotel-card">
+      <img src="https://images.unsplash.com/photo-1496417263034-38ec4f0b665a" alt="Sunset Boulevard Hotel – Los Angeles">
+      <h3>Sunset Boulevard Hotel – Los Angeles</h3>
+      <p>Hollywood Lifestyle</p>
+      <button class="btn" onclick="openBooking('Sunset Boulevard Hotel – Los Angeles')">Book Now</button>
+    </div>
+
+    <!-- 15 -->
+    <div class="hotel-card">
+      <img src="./austria.webp" alt="Alpine View Resort – Austria">
+      <h3>Alpine View Resort – Austria</h3>
+      <p>Snow & Serenity</p>
+      <button class="btn" onclick="openBooking('Alpine View Resort – Austria')">Book Now</button>
+    </div>
+
+    <!-- 16 -->
+    <div class="hotel-card">
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="Desert Pearl Hotel – Abu Dhabi">
+      <h3>Desert Pearl Hotel – Abu Dhabi</h3>
+      <p>Luxury Desert Escape</p>
+      <button class="btn" onclick="openBooking('Desert Pearl Hotel – Abu Dhabi')">Book Now</button>
+    </div>
+
+    <!-- 17 -->
+    <div class="hotel-card">
+      <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750" alt="Moonlight Bay Resort – Seychelles">
+      <h3>Moonlight Bay Resort – Seychelles</h3>
+      <p>Romantic Island Stay</p>
+      <button class="btn" onclick="openBooking('Moonlight Bay Resort – Seychelles')">Book Now</button>
+    </div>
+
+    <!-- 18 -->
+    <div class="hotel-card">
+      <img src="https://images.unsplash.com/photo-1576354302919-96748cb8299e" alt="Royal Orchid Hotel – Bangkok">
+      <h3>Royal Orchid Hotel – Bangkok</h3>
+      <p>Elegant City Hotel</p>
+      <button class="btn" onclick="openBooking('Royal Orchid Hotel – Bangkok')">Book Now</button>
+    </div>
+
+    <!-- 19 -->
+    <div class="hotel-card">
+      <img src="./sapphire.webp" alt="Sapphire Inn – Toronto">
+      <h3>Sapphire Inn – Toronto</h3>
+      <p>Comfort & Style</p><br>
+      <button class="btn" onclick="openBooking('Sapphire Inn – Toronto')">Book Now</button>
+    </div>
+
+    <!-- 20 -->
+    <div class="hotel-card">
+      <img src="https://images.unsplash.com/photo-1560347876-aeef00ee58a1" alt="Majestic Crown Hotel – Istanbul">
+      <h3>Majestic Crown Hotel – Istanbul</h3>
+      <p>Historic Luxury</p>
+      <button class="btn" onclick="openBooking('Majestic Crown Hotel – Istanbul')">Book Now</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- BOOKING POPUP MODAL -->
+<!-- BOOKING MODAL -->
+<div class="booking-modal" id="bookingModal">
+  <div class="booking-box">
+    <span class="close-btn" onclick="closeBooking()">×</span>
+    <h2>Book Your Hotel</h2>
+
+    <form id="bookingForm">
+      <label>Hotel</label>
+      <input type="text" id="hotelName" name="hotel" readonly>
+
+      <label>Full Name</label>
+      <input type="text" name="name" placeholder="Enter your full name" required>
+
+      <label>Email</label>
+      <input type="email" name="email" placeholder="Enter your email" required>
+
+      <label>Check-in Date</label>
+      <input type="date" name="checkin" required>
+
+      <label>Check-out Date</label>
+      <input type="date" name="checkout" required>
+
+      <button type="submit" class="btn">Confirm Booking</button>
+    </form>
+  </div>
+</div>
+
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

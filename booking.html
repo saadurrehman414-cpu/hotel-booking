@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Booking | LuxStay</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+<h1 class="logo">LuxStay</h1>
+</header>
+
+<section class="contact-section">
+<h2>Booking Confirmation</h2>
+
+<div class="booking-summary">
+<p><strong>Hotel:</strong> <span id="hotel"></span></p>
+<p><strong>Name:</strong> <span id="name"></span></p>
+<p><strong>Email:</strong> <span id="email"></span></p>
+<p><strong>Check-in:</strong> <span id="checkin"></span></p>
+<p><strong>Check-out:</strong> <span id="checkout"></span></p>
+
+<button class="btn">Confirm Booking</button>
+</div>
+</section>
+
+<script>
+const p=new URLSearchParams(window.location.search);
+["hotel","name","email","checkin","checkout"].forEach(id=>{
+document.getElementById(id).innerText=p.get(id);
+});
+</script>
+
+</body>
+</html>

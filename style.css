@@ -1,0 +1,176 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI;}
+body{background:#f4f6f9}
+.navbar{display:flex;justify-content:space-between;padding:20px;background:#0a1a2f;color:#fff}
+.navbar a{color:#fff;margin-left:20px;text-decoration:none}
+.logo{font-size:26px}
+.slider{height:90vh;position:relative;overflow:hidden}
+.slides{position:absolute;width:100%;height:100%;opacity:0;transition:1.5s;background-size:cover;background-position:center}
+.slides.active{opacity:1}
+.slide-content{text-align:center;color:#fff;margin-top:30vh}
+.btn{background:#ffb703;border:none;padding:12px 25px;cursor:pointer;margin-top:10px}
+.hotel-section{padding:40px;text-align:center}
+.hotel-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.hotel-card{background:#fff;padding:15px;border-radius:10px;transition:.4s}
+.hotel-card:hover{transform:translateY(-8px)}
+.hotel-card img{width:100%;border-radius:10px}
+.booking-modal{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.7);display:none;justify-content:center;align-items:center}
+.booking-box{background:#fff;padding:25px;width:90%;max-width:400px;border-radius:12px}
+.booking-box input{width:100%;padding:10px;margin:8px 0}
+.close-btn{float:right;font-size:22px;cursor:pointer}
+.contact-section{text-align:center;padding:50px}
+.contact-form{max-width:400px;margin:auto}
+.contact-form input,.contact-form textarea{width:100%;padding:10px;margin:10px 0}
+@media(max-width:768px){.navbar{flex-direction:column;text-align:center}}
+/* SLIDER ARROWS */
+.arrow {
+  position: absolute;
+  top: 50%;
+  font-size: 40px;
+  color: #fff;
+  cursor: pointer;
+  padding: 10px;
+  z-index: 10;
+  user-select: none;
+  transition: 0.3s;
+}
+
+.arrow:hover {
+  color: #ffb703;
+}
+
+.left { left: 20px; }
+.right { right: 20px; }
+
+/* DOTS */
+.dots {
+  position: absolute;
+  bottom: 20px;
+  width: 100%;
+  text-align: center;
+}
+
+.dot {
+  height: 12px;
+  width: 12px;
+  background: #fff;
+  border-radius: 50%;
+  display: inline-block;
+  margin: 0 5px;
+  cursor: pointer;
+  opacity: 0.5;
+  transition: 0.3s;
+}
+
+.dot.active,
+.dot:hover {
+  opacity: 1;
+  background: #ffb703;
+}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI,sans-serif;}
+body{background:#f4f6f9}
+
+/* NAVBAR */
+.navbar{display:flex;justify-content:space-between;align-items:center;padding:20px;background:#0a1a2f;color:#fff;flex-wrap:wrap}
+.navbar a{color:#fff;margin-left:20px;text-decoration:none;transition:0.3s}
+.navbar a:hover{color:#ffb703}
+.logo{font-size:26px;font-weight:bold}
+
+/* HOTELS SECTION */
+.hotel-section{padding:40px;text-align:center}
+.hotel-section h2{margin-bottom:30px;font-size:36px;color:#0a1a2f}
+.hotel-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px}
+
+/* HOTEL CARD */
+.hotel-card{background:#fff;padding:15px;border-radius:12px;box-shadow:0 5px 15px rgba(0,0,0,0.1);transition:0.4s}
+.hotel-card:hover{transform:translateY(-10px)}
+.hotel-card img{width:100%;height:180px;object-fit:cover;border-radius:10px}
+.hotel-card h3{margin:12px 0 5px;color:#0a1a2f;font-size:20px}
+.hotel-card p{color:#555;font-size:14px;margin-bottom:12px}
+.hotel-card .btn{background:#ffb703;border:none;padding:10px 20px;color:#000;font-weight:bold;border-radius:5px;cursor:pointer;transition:0.3s}
+.hotel-card .btn:hover{background:#ffa500;color:#fff}
+
+/* BOOKING MODAL */
+.booking-modal{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.7);display:none;justify-content:center;align-items:center;z-index:1000}
+.booking-box{background:#fff;padding:25px;width:90%;max-width:400px;border-radius:12px;animation:popup 0.4s ease}
+@keyframes popup{from{transform:scale(0.7);opacity:0}to{transform:scale(1);opacity:1}}
+.booking-box h2{text-align:center;margin-bottom:15px}
+.booking-box input{width:100%;padding:12px;margin:8px 0;border-radius:5px;border:1px solid #ccc}
+.booking-box button{width:100%;padding:12px;margin-top:10px;border:none;border-radius:5px;background:#ffb703;font-weight:bold;cursor:pointer;transition:0.3s}
+.booking-box button:hover{background:#ffa500;color:#fff}
+.close-btn{float:right;font-size:22px;cursor:pointer}
+@media(max-width:768px){.hotel-grid{grid-template-columns:1fr}}
+/* BOOKING MODAL STYLING */
+.booking-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.booking-box {
+  background: #fff;
+  padding: 25px;
+  width: 90%;
+  max-width: 400px;
+  border-radius: 12px;
+  position: relative;
+  animation: popup 0.4s ease;
+}
+
+@keyframes popup {
+  from { transform: scale(0.7); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.booking-box h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #0a1a2f;
+}
+
+.booking-box label {
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 4px;
+  font-weight: bold;
+  color: #333;
+}
+
+.booking-box input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.booking-box button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 6px;
+  background: #ffb703;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.booking-box button:hover {
+  background: #ffa500;
+  color: #fff;
+}
+
+.close-btn {
+  position: absolute;
+  top: 12px;
+  right: 15px;
+  font-size: 24px;
+  cursor: pointer;
+}
